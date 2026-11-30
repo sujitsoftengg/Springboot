@@ -20,5 +20,9 @@
     <file url="file://$PROJECT_DIR$/P07_BeenLifeCycleDemo/src/main/resources" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/P08_BeenLifeCycleDestroyed/src/main/java" charset="UTF-8" />
     <file url="file://$PROJECT_DIR$/P08_BeenLifeCycleDestroyed/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/P09_XMLBasedConfigDemo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/P09_XMLBasedConfigDemo/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/XMLBasedConfigDemo/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/XMLBasedConfigDemo/src/main/resources" charset="UTF-8" />
   </component>
 </project>

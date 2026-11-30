@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="P04_CircularDependencyDemo" />
         <module name="P02_DI_And_IOC_Understanding" />
+        <module name="P09_XMLBasedConfigDemo" />
         <module name="P07_BeenLifeCycleDemo" />
         <module name="P08_BeenLifeCycleDestroyed" />
         <module name="P05_BeanScopeDemo" />
@@ -18,6 +19,7 @@
     <bytecodeTargetLevel>
       <module name="P06_BeenLifeCycle" target="25" />
       <module name="P06_InitializationCallBack_BeenLifeCycle" target="25" />
+      <module name="XMLBasedConfigDemo" target="25" />
     </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">

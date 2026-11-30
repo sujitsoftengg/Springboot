@@ -14,11 +14,14 @@
         <option value="$PROJECT_DIR$/P06_BeenLifeCycleDemo/pom.xml" />
         <option value="$PROJECT_DIR$/P07_BeenLifeCycleDemo/pom.xml" />
         <option value="$PROJECT_DIR$/P08_BeenLifeCycleDestroyed/pom.xml" />
+        <option value="$PROJECT_DIR$/XMLBasedConfigDemo/pom.xml" />
+        <option value="$PROJECT_DIR$/P09_XMLBasedConfigDemo/pom.xml" />
       </list>
     </option>
     <option name="ignoredFiles">
       <set>
         <option value="$PROJECT_DIR$/P06_BeenLifeCycle/pom.xml" />
+        <option value="$PROJECT_DIR$/XMLBasedConfigDemo/pom.xml" />
       </set>
     </option>
   </component>
