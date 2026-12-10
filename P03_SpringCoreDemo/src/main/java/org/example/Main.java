@@ -7,10 +7,18 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 public class Main {
 
     static void main(String[] args) {
-//        PaymentService paymentOnline = new PaymentService();
-//        OrderService order = new OrderService(paymentOnline);
-//        order.placeOrder();
+        /*
 
+        //In this process object create and handle by my self
+
+        PaymentService paymentOnline = new PaymentService();
+          // Constructor Injection
+        OrderService order = new OrderService(paymentOnline);
+        order.placeOrder();
+
+        */
+
+        // In this process Obj handle by spring that's call been
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
 
         OrderService order = context.getBean(OrderService.class);

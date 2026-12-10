@@ -11,7 +11,7 @@ public class OrderService {
     }
 
     public OrderService(){
-
+        System.out.println("OrderService created");
     }
 
 
