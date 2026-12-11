@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+
+<!--    You can write id unique and name multiple types as per requird-->
+
+        <bean id="orderService"
+              name="orderServiceBean, orderMethod, OrderBean"
+              class="org.example.OrderService">
+            <!--              init-method is behaved like post construct and destroy-method is behaved like pre Destroy -->
+            <!--              init-method=""                                                                        -->
+            <!--              destroy-method=""                                                                     -->
+            <!--            Scope use for type of bean clarification singleton or prototype                         -->
+            <!--            scope=""                                                                                -->
+        </bean>
+
+        <bean id="paymentService"
+              name="paymentService, paymentSer, payMethod"
+              class="org.example.PaymentService">
+        </bean>
+
+        <bean id="notificationService"
+              name="notificationService, notificationMethod"
+              class="org.example.NotificationService">
+            <!--It is constructor injection-->
+                <!--
+                    dependencies injection
+                    index are optional not required if already maintain index in si. no.
+                    and name should be same method parameter it also not mandatory
+                    but mandatory is ref.
+                -->
+            <constructor-arg index="0" ref="paymentService" name="paymentService"/>
+            <constructor-arg index="1" ref="orderService" name="orderService"/>
+            
+            <!--It is Setter Injection-->
+            <!--name should be same as setter name without set word only name and ref should be same as bean name id-->
+            <property name="paymentService" ref="paymentService"/>
+            <property name="orderService" ref="orderService"/>
+
+            <!--            field injection not allowed in xml based configuration -->
+        </bean>
+        <!-- this is prototype bean-->
+        <bean name="userService" class="org.example.UserService" scope="prototype">
+        <!--this is string field property value set-->
+            <property name="anyValue" value="Sujit"/>
+        <!--This is list property pass through constructor because required -->
+            <constructor-arg name="userIds">
+                <list>
+                    <value>Amit</value>
+                    <value>Sumi</value>
+                    <value>Sujit</value>
+                </list>
+
+<!--                you can also pass different type value through property or constructor tag                      -->
+<!--                <map>                                                                                           -->
+<!--                    <entry key="" value=""/>                                                                    -->
+<!--                </map>                                                                                          -->
+<!--                <set>                                                                                           -->
+<!--                    <value>ABC</value>                                                                          -->
+<!--                </set>                                                                                          -->
+
+
+            </constructor-arg>
+
+
+
+        </bean>
+
+</beans>
